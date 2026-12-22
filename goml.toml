@@ -2,4 +2,4 @@
 path = "ecosystem::object"
 
 [dependencies]
-"ecosystem::compress" = "0.1.0"
+"ecosystem::compress" = true
